@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App</title>
+</head>
+<body>
+    <div class="min-h-screen bg-background">
+        <!-- Header Component -->
+        <header id="components/header.tsx"></header>
+        
+        <main>
+            <!-- Hero Component -->
+            <section id="components/hero.tsx"></section>
+
+            <!-- ServiceSchedule Component -->
+            <section id="components/service-schedule.tsx"></section>
+            
+            <!-- LiveStream Component -->
+            <section id="components/live-stream.tsx"></section>
+            
+            <!-- MinistryHighlights Component -->
+            <section id="components/ministry-highlights.tsx"></section>
+
+            <!-- About Component -->
+            <section id="components/about.tsx"></section>
+
+            <!-- Articles Component -->
+            <section id="components/articles.tsx"></section>
+
+            <!-- Gallery Component -->
+            <section id="components/gallery.tsx"></section>
+
+            <!-- Contact Component -->
+            <section id="components/contact.tsx"></section>
+        </main>
+        
+        <!-- Footer Component -->
+        <footer id="components/footer.tsx"></footer>
+    </div>
+
+    <script>
+        // Equivalent to useState('home')
+        let activeSection = 'home';
+        
+        function setActiveSection(newSection) {
+            activeSection = newSection;
+            // Update UI based on active section
+            console.log('Active section:', activeSection);
+        }
+        
+        // Initialize components when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Here you would initialize each component
+            // similar to how React components would render
+        });
+    </script>
+</body>
+</html>
